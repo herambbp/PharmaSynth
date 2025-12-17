@@ -1,12 +1,8 @@
-import ChatInterface from './components/ChatInterface';
+import EnhancedChatInterface from './components/EnhancedChatInterface';
 import './styles/globals.css';
 
 function App() {
-  return (
-    <div className="texture-overlay">
-      <ChatInterface />
-    </div>
-  );
+  return <EnhancedChatInterface />;
 }
 
 export default App;

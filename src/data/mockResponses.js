@@ -13,6 +13,43 @@ export const mockResponses = {
       title: "Metformin for Cancer Prevention in Pre-Diabetic Population",
       score: 87,
       priority: "high",
+      // CHART DATA
+      visualizations: {
+        marketTrend: [
+          { year: '2024', value: 2.8 },
+          { year: '2025', value: 3.2 },
+          { year: '2026', value: 4.1 },
+          { year: '2027', value: 5.8 },
+          { year: '2028', value: 8.0 },
+        ],
+        trialPhases: [
+          { name: 'Phase I', value: 5 },
+          { name: 'Phase II', value: 12 },
+          { name: 'Phase III', value: 6 },
+          { name: 'Phase IV', value: 22 },
+        ],
+        opportunityRadar: [
+          { dimension: 'Market Size', value: 85 },
+          { dimension: 'Unmet Need', value: 92 },
+          { dimension: 'Patent Freedom', value: 88 },
+          { dimension: 'Clinical Evidence', value: 90 },
+          { dimension: 'Regulatory Path', value: 78 },
+          { dimension: 'Competition', value: 65 },
+        ],
+        patentTimeline: [
+          { year: '2024', patents: 2 },
+          { year: '2025', patents: 5 },
+          { year: '2026', patents: 8 },
+          { year: '2027', patents: 3 },
+          { year: '2028', patents: 1 },
+        ],
+        competitiveLandscape: [
+          { name: 'Cancer Prev.', competitors: 15 },
+          { name: 'Diabetes', competitors: 45 },
+          { name: 'Anti-aging', competitors: 8 },
+          { name: 'PCOS', competitors: 12 },
+        ],
+      },
       sections: [
         {
           title: "Clinical Evidence",
